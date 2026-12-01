@@ -12,14 +12,14 @@ const programs = [
   },
   {
     title: 'Asset Utilization',
-    bestFor: 'Investors with substantial liquid assets who would rather not document income the usual way.',
+    bestFor: 'Investors with significant cash or investments.',
     qualify: 'On verified assets, not tax returns or W-2s.',
     structure: 'Purchase, refinance, or cash-out on investment property.',
     cta: requestQuote,
   },
   {
     title: 'Bank Statement / Alt Doc',
-    bestFor: 'Self-employed investors whose tax returns do not show the full picture.',
+    bestFor: 'Investors whose bank statements reflect their income better than their tax returns.',
     qualify: 'On business bank statements or other records, not W-2s.',
     structure: 'Purchase, refinance, or cash-out, in an LLC or in your name.',
     cta: requestQuote,
@@ -34,21 +34,21 @@ const programs = [
   {
     title: 'Fix & Flip',
     bestFor: 'Buying a residential investment property, renovating it, and selling it.',
-    qualify: 'On the deal and the project, arranged through third-party lending partners.',
+    qualify: 'On the deal and the project.',
     structure: 'Short-term financing. Program maximums are on the Fix & Flip page.',
     cta: { label: 'View program', to: '/fix-and-flip' },
   },
   {
     title: 'Rehab',
     bestFor: 'Renovating an investment property you plan to hold as a rental.',
-    qualify: 'Quoted per deal, arranged through third-party lending partners.',
+    qualify: 'Quoted per deal.',
     structure: 'Short-term renovation financing. A later DSCR refinance is a separate qualification.',
     cta: { label: 'View program', to: '/rehab-loans' },
   },
   {
     title: 'Ground-Up',
     bestFor: 'Building a new residential investment property to sell or hold as a rental.',
-    qualify: 'On the project, arranged through third-party lending partners.',
+    qualify: 'On the project.',
     structure: 'Short-term construction financing. Program maximums are on the Ground-Up page.',
     cta: { label: 'View program', to: '/ground-up-construction' },
   },
@@ -65,10 +65,11 @@ const LoanProgramsPage = () => (
                 Loan programs
               </p>
               <h1 className="display-5 fw-bold">
-                Loan programs for investment property.
+                Compare loans for your investment property
               </h1>
-              <p className="lead text-muted">
-                See who each program is for, how you qualify, and what it can be used for.
+              <p className="lead text-muted">Each card says who it is for and how you qualify</p>
+              <p className="text-muted">
+                A DSCR loan looks at whether the property’s income can cover the payment, not at your income.
               </p>
               <div className="d-flex flex-wrap gap-3">
                 <Link className="btn btn-outline-primary btn-lg" to="/request-quote">
@@ -91,13 +92,13 @@ const LoanProgramsPage = () => (
                   <h3 className="h5">{program.title}</h3>
                   <div className="loan-option-card__facts">
                     <p>
-                      <strong>Best for.</strong> {program.bestFor}
+                      <strong>Best for:</strong> {program.bestFor}
                     </p>
                     <p>
-                      <strong>How you qualify.</strong> {program.qualify}
+                      <strong>How you qualify:</strong> {program.qualify}
                     </p>
                     <p>
-                      <strong>Typical structure.</strong> {program.structure}
+                      <strong>Structure:</strong> {program.structure}
                     </p>
                   </div>
                   <Link className="btn btn-link p-0 loan-option-card__cta" to={program.cta.to}>

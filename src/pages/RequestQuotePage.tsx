@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 
+const FORM_ID = 'U8aJhSFaofCQPUowojHC'
 const FORM_IFRAME_ID = 'inline-U8aJhSFaofCQPUowojHC'
 const CALENDAR_IFRAME_ID = '6Q8mdj3PWaajnwQPSB2Q_website'
 const CALENDAR_ID = '6Q8mdj3PWaajnwQPSB2Q'
@@ -14,8 +15,7 @@ const ghlHandlerRegistered = () =>
 
 // form_embed.js hides each iframe until the iframe reports in. If that message is missed, this
 // makes the iframe visible again.
-const revealIfHidden = (id: string) => {
-  const iframe = document.getElementById(id)
+const revealIfHidden = (iframe: HTMLElement | null) => {
   if (iframe === null) return
   const { style } = iframe
   if (style.opacity === '0' || style.visibility === 'hidden' || style.left === '-9999px') {
@@ -61,6 +61,12 @@ const trackLeadOnce = (storageKey: string, contentName: string) => {
   return true
 }
 
+// On an in-site return visit form_embed.js renames the form iframe (for example to
+// inline-U8aJhSFaofCQPUowojHC___1), so find it by src first, then by id prefix, never by exact id only
+const formIframe = () =>
+  document.querySelector<HTMLIFrameElement>(`iframe[src*="/widget/form/${FORM_ID}"]`) ??
+  document.querySelector<HTMLIFrameElement>(`iframe[id^="${FORM_IFRAME_ID}"]`)
+
 const iframeWindow = (id: string) =>
   (document.getElementById(id) as HTMLIFrameElement | null)?.contentWindow
 
@@ -72,7 +78,7 @@ const handleGhlMessage = (event: MessageEvent) => {
   const action: unknown = event.data[0]
   let leadFired = false
 
-  if (action === 'set-sticky-contacts' && event.source && event.source === iframeWindow(FORM_IFRAME_ID)) {
+  if (action === 'set-sticky-contacts' && event.source && event.source === formIframe()?.contentWindow) {
     leadFired = trackLeadOnce('ml_lead_form', 'website_form')
   } else if (
     action === 'msgsndr-booking-complete' &&
@@ -122,8 +128,8 @@ const RequestQuotePage = () => {
   useEffect(() => {
     if (!ready) return
     const timer = window.setTimeout(() => {
-      revealIfHidden(FORM_IFRAME_ID)
-      revealIfHidden(CALENDAR_IFRAME_ID)
+      revealIfHidden(formIframe())
+      revealIfHidden(document.getElementById(CALENDAR_IFRAME_ID))
     }, SAFETY_NET_MS)
     return () => window.clearTimeout(timer)
   }, [ready])

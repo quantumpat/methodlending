@@ -6,16 +6,8 @@ const TeamPage = () => (
       <div className="container">
         <div className="row align-items-center g-4">
           <div className="col-lg-6">
-            <p className="text-uppercase text-primary fw-semibold mb-2">
-              Our team
-            </p>
-            <h1 className="display-5 fw-bold">
-              The two people who will work your deal.
-            </h1>
-            <p className="lead text-muted">
-              Aaron Iverson and Miles Trotter work investor deals here. One of them
-              will quote your file and stay on it through closing.
-            </p>
+            <h1 className="display-5 fw-bold">Our team</h1>
+            <p className="lead text-muted">One of us will be with you from the first call to closing</p>
             <div className="d-flex flex-wrap gap-3">
               <Link className="btn btn-primary btn-lg" to="/request-quote">
                 Request a Quote
@@ -41,11 +33,10 @@ const TeamPage = () => (
               />
               <div className="card-body">
                 <h3 className="h5">Aaron Iverson</h3>
-                <p className="fw-semibold mb-2">CEO</p>
+                <p className="fw-semibold mb-2">CEO &amp; Broker</p>
                 <p className="text-muted mb-0">
-                  Aaron is CEO of Method Lending. He works with investors on DSCR
-                  and other business-purpose loans, from the first quote through
-                  closing.
+                  Aaron comes from wholesale mortgage. He knows how wholesale lenders review a borrower, which
+                  helps your deal move faster with fewer surprises.
                 </p>
                 <p className="mt-3 mb-0">
                   <a href="mailto:aiverson@methodlending.com">aiverson@methodlending.com</a>
@@ -62,11 +53,10 @@ const TeamPage = () => (
               />
               <div className="card-body">
                 <h3 className="h5">Miles Trotter</h3>
-                <p className="fw-semibold mb-2">President</p>
+                <p className="fw-semibold mb-2">President &amp; Broker</p>
                 <p className="text-muted mb-0">
-                  Miles is President of Method Lending. He comes from both mortgage
-                  and real estate and works investor deals the same way: direct
-                  communication and a clear quote.
+                  Miles comes from commercial and residential real estate, so he looks at a deal the way an
+                  investor does. He helps you find the loan that fits the property and your plan for it.
                 </p>
                 <p className="mt-3 mb-0">
                   <a href="mailto:mtrotter@methodlending.com">mtrotter@methodlending.com</a>
