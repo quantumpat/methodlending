@@ -8,11 +8,10 @@ const Home = () => (
           <div className="col-lg-12">
             <div className="hero-glass-card">
               <h1 className="display-5 fw-bold">
-                Built for Real Estate Investors.
+                Built for Real Estate Investors
               </h1>
               <h5 className="lead display-9 fs-3">
-                DSCR and other business-purpose loans for rental and investment property. Qualify on the
-                property’s cash flow, not your W-2.
+                Business-purpose loans for rentals, flips, rehabs, and new builds
               </h5>
               <div className="d-flex flex-wrap gap-3">
                 <Link className="btn btn-primary btn-lg" to="/request-quote">
@@ -77,8 +76,8 @@ const Home = () => (
           <div className="col-12">
             <h2 className="h3 fw-bold">Loan programs</h2>
             <p className="text-muted mb-0">
-              DSCR, asset utilization, bank statement / alt doc, and 5+ unit property, plus fix and flip,
-              rehab, and ground-up. <Link to="/loan-programs">Compare programs</Link>
+              Compare the programs we quote for investment property, including DSCR, assets, bank statements,
+              and 5+ units. <Link to="/loan-programs">Compare programs</Link>
             </p>
           </div>
         </div>
@@ -103,7 +102,7 @@ const Home = () => (
                     Asset Utilization
                   </Link>
                 </h3>
-                <p className="text-muted mb-0">For investors with substantial liquid assets who would rather not document income the usual way.</p>
+                <p className="text-muted mb-0">For investors with significant cash or investments.</p>
               </div>
             </div>
           </div>
@@ -115,7 +114,7 @@ const Home = () => (
                     Bank Statement / Alt Doc
                   </Link>
                 </h3>
-                <p className="text-muted mb-0">For self-employed investors whose tax returns do not show the full picture.</p>
+                <p className="text-muted mb-0">For investors whose bank statements reflect their income better than their tax returns.</p>
               </div>
             </div>
           </div>

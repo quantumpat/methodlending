@@ -3,7 +3,7 @@ import ProgramPage from '../components/ProgramPage'
 const FixAndFlipPage = () => (
   <ProgramPage
     eyebrow="FIX & FLIP LOANS"
-    title="Short-term financing to buy, renovate, and sell."
+    title="Short-term financing to buy, renovate, and sell"
     intro="For residential investment properties you plan to sell after the renovation. We review your deal and arrange the loan through our third-party lending partners."
     highlights={[
       { value: 'Up to 93%', desc: 'loan-to-cost (LTC)' },
@@ -15,7 +15,7 @@ const FixAndFlipPage = () => (
       { value: 'Non-owner occupied', desc: 'investment properties; vacant-property requirements apply' },
     ]}
     disclosure="Figures shown are program maximums. All applicable leverage limits apply together, and the most restrictive limit sets the loan amount; not every borrower or project qualifies for maximum leverage. Actual terms depend on the borrower, property, project, and lender approval. Not a commitment to lend. Method Lending, LLC is a mortgage broker that arranges business-purpose financing through third-party lending partners. Method Lending does not fund loans, perform lender valuations, or make underwriting or credit decisions."
-    ctaText="Share your deal, and we’ll quote financing options through our lending partners."
+    ctaText="Send the deal and we will quote options through our lending partners."
   />
 )
 

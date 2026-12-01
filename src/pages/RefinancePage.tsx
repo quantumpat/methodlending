@@ -12,7 +12,7 @@ const RefinancePage = () => {
             <div className="col-lg-6">
               <p className="text-uppercase text-primary fw-semibold mb-2">Refinance loans</p>
               <h1 className="display-5 fw-bold">
-                Refinance an investment property.
+                Refinance an investment property
               </h1>
               <p className="lead text-muted">
                 Change the rate or term on a rental, qualified on the property’s rent. If you want cash out, that
@@ -25,7 +25,7 @@ const RefinancePage = () => {
 
       <section id="refinance-reasons" className="section">
         <div className="container">
-          <h2 className="h2 fw-bold mb-4">Rate-and-term or cash-out.</h2>
+          <h2 className="h2 fw-bold mb-4">Rate-and-term or cash-out</h2>
           <div className="row g-4">
             <div className="col-md-6">
               <div className="card h-100 border-0 shadow-sm">
@@ -86,7 +86,6 @@ const RefinancePage = () => {
                     <li>Loan amounts up to $3M.</li>
                     <li>Minimum 680 credit score.</li>
                     <li>Experienced investors preferred.</li>
-                    <li>Ideal for value-add properties.</li>
                   </ul>
                 </div>
               </div>

@@ -2,13 +2,13 @@
   {
     "path": "/",
     "title": "Method Lending | Built for real estate investors",
-    "description": "DSCR, bank-statement, and asset-based loans for real estate investors. Purchase, refinance, and cash-out on investment property.",
+    "description": "Business-purpose loans for rentals, flips, rehabs, and new builds.",
     "image": "/images/og/page-home.png"
   },
   {
     "path": "/purchase",
     "title": "Buy an Investment Property | Method Lending",
-    "description": "Buy an investment property. Most purchase quotes start with DSCR: the property’s rent, not your personal income.",
+    "description": "Buy an investment property. See how DSCR is calculated, and what other programs we quote if DSCR is not a fit.",
     "image": "/images/og/page-purchase.png"
   },
   {
@@ -26,7 +26,7 @@
   {
     "path": "/loan-programs",
     "title": "Loan Programs | Method Lending",
-    "description": "Loan programs for investment property, including DSCR, asset utilization, bank statement / alt doc, multi-unit, fix and flip, rehab, and ground-up.",
+    "description": "Compare loans for your investment property, including DSCR, asset utilization, bank statement, multi-unit, fix and flip, rehab, and ground-up.",
     "image": "/images/og/page-loan-options.png"
   },
   {
@@ -56,7 +56,7 @@
   {
     "path": "/team",
     "title": "Team | Method Lending",
-    "description": "Aaron Iverson and Miles Trotter, the two people who will work your deal.",
+    "description": "Our team. One of us will be with you from the first call to closing.",
     "image": "/images/og/page-our-team.png"
   },
   {
